@@ -23,3 +23,5 @@ Then run:
 That makes `output-dir/input.avi`. If the video is over 80 minutes, it splits into `input-part01.avi`, `input-part02.avi`, and so on. A 2 hour video takes about 4 minutes to encode.
 
 For other sizes, use `indeo3_program.py` instead. The fast encoder only does 320x240.
+
+Have not tested on Mac, it probably works. For Windows the python one might work otherwise just use WSL (Windows Subsystem for Linux).
